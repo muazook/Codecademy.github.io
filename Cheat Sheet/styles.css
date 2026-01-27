@@ -56,7 +56,6 @@ td:nth-child(2) {
     line-height: 1;
     padding-left: 14px;
     padding-right: 14px;
-    width: 100%;
 }
 
 td:nth-child(3) {
@@ -133,3 +132,4 @@ a {
 
 
 }
+
